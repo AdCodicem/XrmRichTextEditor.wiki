@@ -2,7 +2,7 @@
 This wiki will show you how to install and configure XrmRichTextEditor.
 
 #Installation
-*Currently XrmRichTextEditor is only available for CRM 2015 and Online, a future release will come for CRM 2011 and 2013.*
+*Currently XrmRichTextEditor is only available for CRM 2015, 2016 and Online, a future release will come for CRM 2011 and 2013.*
 
 Install the latest version for your CRM version from the [Releases](https://github.com/BackToTheCrm/XrmRichTextEditor/releases) page.
 
